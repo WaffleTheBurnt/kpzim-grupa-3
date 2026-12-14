@@ -21,8 +21,8 @@ Sve potrebne datoteke nalaze se u mapi `data/`. Rad ne treba internet.
 ## Upute za korištenje
 | Radnja | Učinak |
 |---|---|
-| [pomak miša] | [...] |
-| [klik] | [...] |
+| [enter] | [promjena seeda] |
+| [space] | [promjena dana u noć] |
 | [tipka x] | [...] |
 
 ## Ideja i proces
